@@ -1,0 +1,22 @@
+[feat] 初始化项目，添加.gitignore文件
+
+[任务描述]
+完成项目初始化，配置Git忽略文件，排除node_modules、环境变量文件、构建产物等不需要提交的内容。
+
+[实现思路]
+参考前端+后端Node项目通用的.gitignore模板，覆盖Node.js、Vite、操作系统、编辑器等常见的忽略项，避免无关文件提交到仓库。
+其他方案：手动逐个添加忽略项，效率低且容易遗漏，因此选择通用模板。
+
+[AI参与情况]
+使用ChatGPT辅助生成，核心Prompt：生成一个Node.js+Vite前后端项目的.gitignore文件，包含所有常见忽略项
+
+[Prompt演化过程]
+初始Prompt：写.gitignore
+修改后Prompt：生成Node.js后端+Vite前端项目的完整.gitignore，包含node_modules、.env、dist、.DS_Store、IDE配置文件等
+修改原因：初始Prompt太简单，补充项目类型和具体需要忽略的文件类型，让AI生成更完整。
+
+[AI输出处理]
+直接使用AI生成的内容，没有修改，内容完整覆盖了所有需要忽略的文件类型。
+
+[问题与反思]
+无问题，一次完成。
