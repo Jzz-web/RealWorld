@@ -1,0 +1,5 @@
+{
+  "watch": ["src"],
+  "ext": "js,json",
+  "ignore": ["db.json", "*.tmp", ".db.json.tmp", "node_modules"]
+}
